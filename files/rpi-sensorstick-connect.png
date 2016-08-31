@@ -1,0 +1,124 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  
+  
+
+
+  <head>
+    <title>
+      rpi-sensorstick-connect.png on WeatherRpi – Attachment
+     – VCT Trac
+    </title>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!--[if IE]><script type="text/javascript">
+      if (/^#__msie303:/.test(window.location.hash))
+        window.location.replace(window.location.hash.replace(/^#__msie303:/, '#'));
+    </script><![endif]-->
+        <link rel="search" href="/trac/vct/search" />
+        <link rel="help" href="/trac/vct/wiki/TracGuide" />
+        <link rel="alternate" href="/trac/vct/raw-attachment/wiki/WeatherRpi/rpi-sensorstick-connect.png" type="image/png; charset=utf-8" title="Original Format" />
+        <link rel="up" href="/trac/vct/wiki/WeatherRpi" title="WeatherRpi" />
+        <link rel="start" href="/trac/vct/wiki" />
+        <link rel="stylesheet" href="/trac/vct/chrome/common/css/trac.css" type="text/css" /><link rel="stylesheet" href="/trac/vct/chrome/common/css/code.css" type="text/css" />
+        <link rel="shortcut icon" href="/trac/vct/chrome/common/trac.ico" type="image/x-icon" />
+        <link rel="icon" href="/trac/vct/chrome/common/trac.ico" type="image/x-icon" />
+    <style id="trac-noscript" type="text/css">.trac-noscript { display: none !important }</style>
+      <link type="application/opensearchdescription+xml" rel="search" href="/trac/vct/search/opensearch" title="Search VCT Trac" />
+      <script type="text/javascript" charset="utf-8" src="/trac/vct/chrome/common/js/jquery.js"></script>
+      <script type="text/javascript" charset="utf-8" src="/trac/vct/chrome/common/js/babel.js"></script>
+      <script type="text/javascript" charset="utf-8" src="/trac/vct/chrome/common/js/trac.js"></script>
+      <script type="text/javascript" charset="utf-8" src="/trac/vct/chrome/common/js/search.js"></script>
+    <script type="text/javascript">
+      jQuery("#trac-noscript").remove();
+      jQuery(document).ready(function($) {
+        $(".trac-autofocus").focus();
+        $(".trac-target-new").attr("target", "_blank");
+        setTimeout(function() { $(".trac-scroll").scrollToTop() }, 1);
+        $(".trac-disable-on-submit").disableOnSubmit();
+      });
+    </script>
+      <script type="text/javascript" src="/trac/vct/chrome/common/js/folding.js"></script>
+      <script type="text/javascript">
+        jQuery(document).ready(function($) {
+          $('#preview table.code').enableCollapsibleColumns($('#preview table.code thead th.content'));
+        });
+      </script>
+  </head>
+  <body>
+    <div id="banner">
+      <div id="header">
+        <a id="logo" href="/trac/vct"><img src="http://www.vctlabs.com/images/logo.png" alt="VCT Trac" height="45" width="48" /></a>
+      </div>
+      <form id="search" action="/trac/vct/search" method="get">
+        <div>
+          <label for="proj-search">Search:</label>
+          <input type="text" id="proj-search" name="q" size="18" value="" />
+          <input type="submit" value="Search" />
+        </div>
+      </form>
+      <div id="metanav" class="nav">
+    <ul>
+      <li class="first">logged in as sarnold</li><li><form action="/trac/vct/logout" class="trac-logout" id="logout" method="post"><div><input type="hidden" name="__FORM_TOKEN" value="d62facdf2afd103d138cd64c" /></div><div><button type="submit" name="logout">Logout</button></div></form></li><li><a href="/trac/vct/prefs">Preferences</a></li><li><a href="/trac/vct/wiki/TracGuide">Help/Guide</a></li><li class="last"><a href="/trac/vct/about">About Trac</a></li>
+    </ul>
+  </div>
+    </div>
+    <div id="mainnav" class="nav">
+    <ul>
+      <li class="first active"><a href="/trac/vct/wiki">Wiki</a></li><li><a href="/trac/vct/timeline">Timeline</a></li><li><a href="/trac/vct/roadmap">Roadmap</a></li><li><a href="/trac/vct/report">View Tickets</a></li><li><a href="/trac/vct/newticket">New Ticket</a></li><li><a href="/trac/vct/search">Search</a></li><li class="last"><a href="/trac/vct/admin">Admin</a></li>
+    </ul>
+  </div>
+    <div id="main">
+      <div id="ctxtnav" class="nav">
+        <h2>Context Navigation</h2>
+        <ul>
+          <li class="last first"><a href="/trac/vct/wiki/WeatherRpi">Back to WeatherRpi</a></li>
+        </ul>
+        <hr />
+      </div>
+    <div id="content" class="attachment">
+        <h1><a href="/trac/vct/wiki/WeatherRpi">WeatherRpi</a>: rpi-sensorstick-connect.png</h1>
+        <table id="info" summary="Description">
+          <tr>
+            <th scope="col">File rpi-sensorstick-connect.png, <span title="95281 bytes">93.0 KB</span> (added by sarnold, <a class="timeline" href="/trac/vct/timeline?from=2014-11-05T21%3A12%3A49-08%3A00&amp;precision=second" title="See timeline at 11/05/2014 09:12:49 PM">22 months ago</a>)</th>
+          </tr>
+          <tr>
+            <td class="message searchable">
+              <p>
+RPi to <a class="missing wiki" href="/trac/vct/wiki/SensorStick" rel="nofollow">SensorStick?</a> connections
+</p>
+
+            </td>
+          </tr>
+        </table>
+        <div id="preview" class="searchable">
+          
+  <div class="image-file"><img src="/trac/vct/raw-attachment/wiki/WeatherRpi/rpi-sensorstick-connect.png" alt="rpi-sensorstick-connect.png" /></div>
+
+        </div>
+          <div class="buttons">
+            <form method="get" action="">
+              <div id="delete">
+                <input type="hidden" name="action" value="delete" />
+                <input type="submit" value="Delete attachment" />
+              </div>
+            </form>
+          </div>
+    </div>
+    <div id="altlinks">
+      <h3>Download in other formats:</h3>
+      <ul>
+        <li class="last first">
+          <a rel="nofollow" href="/trac/vct/raw-attachment/wiki/WeatherRpi/rpi-sensorstick-connect.png">Original Format</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+    <div id="footer" lang="en" xml:lang="en"><hr />
+      <a id="tracpowered" href="http://trac.edgewall.org/"><img src="/trac/vct/chrome/common/trac_logo_mini.png" height="30" width="107" alt="Trac Powered" /></a>
+      <p class="left">Powered by <a href="/trac/vct/about"><strong>Trac 1.0.11</strong></a><br />
+        By <a href="http://www.edgewall.org/">Edgewall Software</a>.</p>
+      <p class="right">Visit the Trac open source project at<br /><a href="http://trac.edgewall.org/">http://trac.edgewall.org/</a></p>
+    </div>
+  </body>
+</html>

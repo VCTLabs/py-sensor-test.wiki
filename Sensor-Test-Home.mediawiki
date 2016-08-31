@@ -9,17 +9,17 @@
 
 == sensor stick ==
 
-[http://embeddedday.com/projects/sensor-stick/ sensor stick overview] ([attachment:SensorStick.pdf ​sensor stick schematic])
+[http://embeddedday.com/projects/sensor-stick/ sensor stick overview] ([files/SensorStick.pdf ​sensor stick schematic])
 
 [http://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/ Simple Guide to the RPi GPIO Header and Pins]
 
-GPIO pin diagram: ([attachment:Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png​] large graphic)
+GPIO pin diagram: ([files/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png​] large graphic)
 
-BMP085: pressure and temperature ([attachment:BMP085_DataSheet_Rev.1.0_01July2008.pdf datasheet])
+BMP085: pressure and temperature ([files/BMP085_DataSheet_Rev.1.0_01July2008.pdf datasheet])
 
-SHT10: humidity and temperature ([attachment:Sensirion_Humidity_SHT1x_Datasheet_V5.pdf datasheet])
+SHT10: humidity and temperature ([files/Sensirion_Humidity_SHT1x_Datasheet_V5.pdf datasheet])
 
-MPU6050: another source of temperature, since we don't care about motion ([attachment:PS-MPU-6000A-00v3.4.pdf datasheet], [attachment:RM-MPU-6000A-00v4.2.pdf register map])
+MPU6050: another source of temperature, since we don't care about motion ([files/PS-MPU-6000A-00v3.4.pdf datasheet], [files/RM-MPU-6000A-00v4.2.pdf register map])
 
 Probably don't want to depend on the MPU6050 for temperature though, since the datasheet doesn't even mention a max error in accuracy unlike datasheets for the other two sensors.
 
@@ -33,11 +33,11 @@ RPi <=> [http://embeddedday.com/projects/sensor-stick/ SensorStick] connections:
 
 3D-printed parts from thingiverse with LED/Photodiode detectors.
 
-Anemometer Vane ([attachment:anemometer_vane.pdf datasheet])  http://www.thingiverse.com/thing:42858
+Anemometer Vane ([files/anemometer_vane.pdf datasheet])  http://www.thingiverse.com/thing:42858
 
 [[./VaneElectronics|Vane assembly instructions]]
 
-Anemometer Cups ([attachment:anemometer_cups.pdf datasheet])  http://www.thingiverse.com/thing:41367
+Anemometer Cups ([files/anemometer_cups.pdf datasheet])  http://www.thingiverse.com/thing:41367
 
 [[./CupElectronics|Cup assembly instructions]]
 
@@ -59,9 +59,9 @@ The main potential issue is calibration and "tuning" (the latter is mostly scree
 
 Read about an example implementation on coffeewithrobots: http://coffeewithrobots.com/detecting-lightning-with-a-raspberry-pi/
 
-AS3935: Franklin Lightning Sensor IC ([attachment:AS3935.pdf datasheet])
+AS3935: Franklin Lightning Sensor IC ([files/AS3935.pdf datasheet])
 
-MOD-1016: doc for breakout board with lightning sensor components ([attachment:MOD-1016_hw_v4_doc_v2.pdf datasheet])
+MOD-1016: doc for breakout board with lightning sensor components ([files/MOD-1016_hw_v4_doc_v2.pdf datasheet])
 
 Just as with the other basic sensor data, we need to define some formats for lightning, etc (both binary and ASCII).  BUFR and GRIB are a bit heavy, as are HDF, NetCDF, etc, so for now I will vote WXM format for binary (as used in MARSS), along with WOCSS input and METAR for ASCII surface observations, and UALF for lightning text format.
 
@@ -103,7 +103,7 @@ We have modified the "https://github.com/VCTLabs/RPi.GPIO" which actually grabs 
 [[./RasperryPiGPIO|Working notes from implementing Plan B]]
 == Test Kernels ==
 
-* linux-raspberrypi-3.16.5+ : ([attachment:rpi-kernel-3.16.5.tar.xz​ kernel image]) ([attachment:modules-3.16.5+.tar.xz modules and firmware])
+* linux-raspberrypi-3.16.5+ : ([files/rpi-kernel-3.16.5.tar.xz​ kernel image]) ([files/modules-3.16.5+.tar.xz modules and firmware])
 
 Test kernel built from upstream rpi-3.16.y branch.  Save your old kernel image and module symbols as a backup, then copy the new files to your /boot partition.  Unpack the modules tarball to "/" and test it.  This one has the BMP and SHT modules enabled, along with a bunch of other sensor modules (one kind of close to the MPU6050 but probably not compatible) but as yet no PiTFT drivers.
 
